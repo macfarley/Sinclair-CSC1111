@@ -53,3 +53,5 @@ notes/
 # Keep versioned submission copies in the repo, but keep personal notes local.
 # This project uses a notes/ folder for learning drafts and a submissions/
 # folder for public-facing, grading-ready work.
+# Keep tests local
+/submissions/Final-Project/tests/
