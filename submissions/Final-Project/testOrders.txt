@@ -1,0 +1,102 @@
+# Test inputs for one simulated day: cup size|flavor|topping:scoops[;topping:scoops...]
+# Order numbers, dates, prices, costs, and weights are assigned by the order workflow.
+Small|Chocolate|Oreos:1
+Medium|Vanilla|Mini M&Ms:2
+Large|Chocolate|Oreos:2;Royal Dansk Butter Cookie Pieces:1
+Small|Peppermint|Candy Cane Pieces:1
+Medium|Chocolate|Oreos:1;Mini M&Ms:1
+Large|Vanilla|Royal Dansk Butter Cookie Pieces:2
+Medium|Gingerbread|Royal Dansk Butter Cookie Pieces:1;Candy Cane Pieces:1
+Small|Chocolate|Mini M&Ms:1
+Large|Vanilla|Oreos:2;Mini M&Ms:1
+Medium|Chocolate|Oreos:2
+Small|Vanilla|Royal Dansk Butter Cookie Pieces:1
+Large|Peppermint|Candy Cane Pieces:2;Oreos:1
+Medium|Chocolate|Mini M&Ms:1;Oreos:1;Royal Dansk Butter Cookie Pieces:1
+Small|Gingerbread|Candy Cane Pieces:1
+Large|Chocolate|Oreos:3;Mini M&Ms:1
+Medium|Vanilla|Mini M&Ms:1;Royal Dansk Butter Cookie Pieces:1
+Small|Chocolate|Oreos:1
+Large|Vanilla|Royal Dansk Butter Cookie Pieces:1;Candy Cane Pieces:1
+Medium|Peppermint|Candy Cane Pieces:1;Mini M&Ms:1
+Small|Chocolate|Oreos:1;Mini M&Ms:1
+Large|Gingerbread|Royal Dansk Butter Cookie Pieces:2;Oreos:1
+Medium|Vanilla|Oreos:1
+Large|Chocolate|Mini M&Ms:2;Oreos:1;Candy Cane Pieces:1
+Small|Vanilla|Mini M&Ms:1
+Medium|Chocolate|Oreos:2;Royal Dansk Butter Cookie Pieces:1
+Large|Vanilla|Oreos:1;Mini M&Ms:1
+Small|Chocolate|Oreos:1
+Medium|Gingerbread|Royal Dansk Butter Cookie Pieces:1
+Large|Chocolate|Mini M&Ms:2;Oreos:2
+Small|Peppermint|Candy Cane Pieces:1
+Medium|Vanilla|Royal Dansk Butter Cookie Pieces:1;Mini M&Ms:1
+Large|Chocolate|Oreos:2;Royal Dansk Butter Cookie Pieces:1;Candy Cane Pieces:1
+Small|Vanilla|Mini M&Ms:1
+Medium|Chocolate|Oreos:1;Mini M&Ms:1
+Large|Gingerbread|Candy Cane Pieces:1;Royal Dansk Butter Cookie Pieces:2
+Small|Chocolate|Oreos:1
+Medium|Vanilla|Oreos:1;Royal Dansk Butter Cookie Pieces:1
+Large|Peppermint|Candy Cane Pieces:2;Mini M&Ms:1
+Medium|Chocolate|Mini M&Ms:2
+Small|Vanilla|Royal Dansk Butter Cookie Pieces:1
+Large|Chocolate|Oreos:2;Mini M&Ms:1;Royal Dansk Butter Cookie Pieces:1;Candy Cane Pieces:1
+Medium|Gingerbread|Royal Dansk Butter Cookie Pieces:1;Oreos:1
+Small|Chocolate|Mini M&Ms:1
+Large|Vanilla|Oreos:2
+Medium|Peppermint|Candy Cane Pieces:1;Oreos:1
+Small|Chocolate|Oreos:1;Royal Dansk Butter Cookie Pieces:1
+Large|Vanilla|Mini M&Ms:2;Royal Dansk Butter Cookie Pieces:1
+Medium|Chocolate|Oreos:1;Mini M&Ms:1
+Small|Gingerbread|Royal Dansk Butter Cookie Pieces:1
+Large|Chocolate|Oreos:2;Mini M&Ms:2
+Medium|Chocolate|Oreos:1
+Small|Vanilla|Mini M&Ms:1
+Large|Chocolate|Oreos:2;Royal Dansk Butter Cookie Pieces:1
+Medium|Peppermint|Candy Cane Pieces:2
+Small|Chocolate|Mini M&Ms:1;Oreos:1
+Large|Vanilla|Royal Dansk Butter Cookie Pieces:1;Mini M&Ms:1
+Medium|Gingerbread|Candy Cane Pieces:1;Royal Dansk Butter Cookie Pieces:1
+Small|Chocolate|Oreos:1
+Large|Vanilla|Oreos:1;Mini M&Ms:2
+Medium|Chocolate|Royal Dansk Butter Cookie Pieces:1;Oreos:1
+Small|Vanilla|Mini M&Ms:1
+Large|Peppermint|Candy Cane Pieces:2;Royal Dansk Butter Cookie Pieces:1
+Medium|Chocolate|Oreos:2;Mini M&Ms:1
+Small|Gingerbread|Royal Dansk Butter Cookie Pieces:1
+Large|Chocolate|Mini M&Ms:2;Oreos:1;Candy Cane Pieces:1
+Medium|Vanilla|Oreos:1;Royal Dansk Butter Cookie Pieces:1
+Small|Chocolate|Oreos:1
+Large|Vanilla|Mini M&Ms:1;Royal Dansk Butter Cookie Pieces:2
+Medium|Peppermint|Candy Cane Pieces:1;Oreos:1
+Small|Chocolate|Mini M&Ms:1
+Large|Gingerbread|Royal Dansk Butter Cookie Pieces:2;Candy Cane Pieces:1
+Medium|Vanilla|Oreos:1;Mini M&Ms:1
+Large|Chocolate|Oreos:2;Mini M&Ms:1;Royal Dansk Butter Cookie Pieces:1
+Small|Vanilla|Royal Dansk Butter Cookie Pieces:1
+Medium|Chocolate|Oreos:1;Mini M&Ms:1
+Small|Vanilla|Oreos:1
+Medium|Chocolate|Mini M&Ms:1;Oreos:1
+Large|Gingerbread|Royal Dansk Butter Cookie Pieces:2
+Small|Chocolate|Oreos:1
+Medium|Peppermint|Candy Cane Pieces:1;Mini M&Ms:1
+Large|Vanilla|Oreos:2;Royal Dansk Butter Cookie Pieces:1
+Medium|Chocolate|Oreos:1;Mini M&Ms:1;Candy Cane Pieces:1
+Small|Vanilla|Mini M&Ms:1
+Large|Chocolate|Oreos:3;Royal Dansk Butter Cookie Pieces:1
+Medium|Gingerbread|Royal Dansk Butter Cookie Pieces:1;Candy Cane Pieces:1
+Small|Chocolate|Oreos:1
+Large|Vanilla|Mini M&Ms:2;Oreos:1
+Medium|Peppermint|Candy Cane Pieces:2
+Small|Chocolate|Mini M&Ms:1
+Large|Vanilla|Royal Dansk Butter Cookie Pieces:1;Oreos:1
+Medium|Chocolate|Oreos:2;Mini M&Ms:1
+Small|Gingerbread|Royal Dansk Butter Cookie Pieces:1
+Large|Chocolate|Oreos:2;Mini M&Ms:1;Royal Dansk Butter Cookie Pieces:1;Candy Cane Pieces:1
+Medium|Vanilla|Mini M&Ms:1;Royal Dansk Butter Cookie Pieces:1
+Small|Chocolate|Oreos:1
+Large|Peppermint|Candy Cane Pieces:1;Mini M&Ms:1
+Medium|Vanilla|Oreos:1;Mini M&Ms:1
+Small|Chocolate|Royal Dansk Butter Cookie Pieces:1;Oreos:1
+Large|Gingerbread|Candy Cane Pieces:1;Royal Dansk Butter Cookie Pieces:2
+Medium|Chocolate|Oreos:2;Mini M&Ms:1

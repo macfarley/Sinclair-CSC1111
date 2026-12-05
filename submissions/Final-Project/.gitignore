@@ -1,0 +1,9 @@
+# Local builds
+/MacMcCoyFinalProject
+/yogurt-pos
+
+# Generated receipts, reports, and report checkpoints
+/customer receipt-*.txt
+/ManagerReport_*.txt
+/lastReportedOrderNumber.txt
+/currentOrderNumber.txt.tmp

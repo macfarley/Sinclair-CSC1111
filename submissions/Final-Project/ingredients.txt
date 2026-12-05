@@ -1,0 +1,21 @@
+Vanilla,Yogurt Flavor,0.12
+Chocolate,Yogurt Flavor,0.15
+Peppermint,Yogurt Flavor,0.18
+Gingerbread,Yogurt Flavor,0.20
+Chocolate and Vanilla Swirl,Yogurt Flavor,0.135
+Peppermint and Gingerbread Swirl,Yogurt Flavor,0.19
+
+Oreos,Topping,0.25
+Mini M&Ms,Topping,0.40
+Royal Dansk Butter Cookie Pieces,Topping,0.30
+Candy Cane Pieces,Topping,0.35
+Brownie Bites,Topping,0.40
+Strawberries,Topping,0.40
+Blueberries,Topping,0.45
+Raspberries,Topping,0.50
+Banana Slices,Topping,0.25
+Chocolate Chips,Topping,0.30
+Rainbow Sprinkles,Topping,0.20
+Gummy Bears,Topping,0.35
+Granola,Topping,0.30
+Chopped Peanuts,Topping,0.30
